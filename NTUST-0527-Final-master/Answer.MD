@@ -51,11 +51,14 @@
 請貼出你對 AI 下達過最有效的 3 個 Prompt：
 
 ```log
-Prompt A： 
+Prompt A： 「請將 legacy_lib.py 的功能模組化，將所有功能封裝到一個 LibraryManager 類別中。」
 
-Prompt B： 
+Prompt B： 「請將原本的 txt 資料儲存格式改為 JSON 格式。」
 
-Prompt C：
+
+Prompt C：「請優化程式效能，避免每次新增書籍時都重新開啟檔案寫入。」
+
+
 ```
 
 ### 2.2 AI 錯誤處理
