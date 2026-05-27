@@ -84,7 +84,25 @@ Prompt C：「請優化程式效能，避免每次新增書籍時都重新開啟
 請貼上執行程式並輸入 show 後，顯示資料清單。(請從呼叫執行程式到結束程式完整的把操作對話複製到下框)
 
 ```log
-
+PS C:\Users\pclab\Desktop\irs_1779844448e4ba56cf6b581cc28ce7991f8427c277c4c82b99\NTUST-0527-Final-master> python .\modern_library.py
+=== 圖書管理系統 v1.0 ===
+> add 深入淺出Python/978001/available
+新增成功！
+> add 資料結構理論/978002/available
+新增成功！
+> add 演算法實作/978003/available
+新增成功！
+> add 重複測試書/978001/available
+ISBN 已存在，無法新增。
+> borrow 978002
+借閱成功！
+> show
+書名: 深入淺出Python, ISBN: 978001, 狀態: available
+書名: 資料結構理論, ISBN: 978002, 狀態: borrowed
+書名: 演算法實作, ISBN: 978003, 狀態: available
+> exit
+系統關閉
+PS C:\Users\pclab\Desktop\irs_1779844448e4ba56cf6b581cc28ce7991f8427c277c4c82b99\NTUST-0527-Final-master>
 ```
 
 ### 3.2 產出的資料檔案格式
